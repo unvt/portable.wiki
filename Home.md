@@ -1,7 +1,4 @@
-Welcome to the portable wiki!
+# Welcome to the portable wiki!
 
-# How to install
-https://github.com/unvt/portable/wiki/How-to-Install
+embed_slide("https://www.slideshare.net/KohkiKikuchi/unvtportablemanualpptx")
 
-# How to use
-https://github.com/unvt/portable/wiki/How-to-use
