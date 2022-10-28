@@ -50,12 +50,16 @@ static ip_address=192.168.10.10/24
 
 
 * After restarting dhcpcd, the terminal will be unresponsive, but you can launch another window and login with ssh to continue working.
+
 ## Configuration of hostapd
+
 ### Edit /etc/hostapd/hostapd.conf
+
 * SSID is set to dronebird
 * Password is also dronebird
 * Note that you cannot save /etc/hostapd/hostapd.conf with a Permission Error unless you use the sudo command to write the new file.
 
+```
 interface=wlan0
 driver=nl80211
 hw_mode=g
@@ -81,6 +85,8 @@ rsn_pairwise=CCMP
 
 
 ## Enable Daemon
+
+
 ```
 sudo systemctl unmask hostapd
 sudo systemctl enable hostapd
