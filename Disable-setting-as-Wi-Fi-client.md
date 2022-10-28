@@ -5,11 +5,13 @@ sudo systemctl stop wpa_supplicant
 sudo systemctl disable wpa_supplicant
 ```
 
-`pi@unvtportable:~ $ sudo systemctl stop wpa_supplicant
+```
+pi@unvtportable:~ $ sudo systemctl stop wpa_supplicant
 pi@unvtportable:~ $ sudo systemctl disable wpa_supplicant
 Removed /etc/systemd/system/dbus-fi.w1.wpa_supplicant1.service.
 Removed /etc/systemd/system/multi-user.target.wants/wpa_supplicant.service.
-pi@unvtportable:~ $ `
+pi@unvtportable:~ $ 
+```
 
 ![image](https://user-images.githubusercontent.com/51436920/198621309-b367952d-d37a-4960-9825-8d6dd199a29c.png)
 
@@ -25,14 +27,18 @@ pi@unvtportable:~ $ `
 ###Rewrite /etc/dhcpcd.conf with an editor.
 
 
-`pi@unvtportable:/etc $ pwd
+```
+pi@unvtportable:/etc $ pwd
 /etc
-pi@unvtportable:/etc $ vi dhcpcd.conf `
+pi@unvtportable:/etc $ vi dhcpcd.conf 
+```
 
-`# UNVT Portable settings
+```
+# UNVT Portable settings
 # denyinterfaces wlan0
 interface wlan0
-static ip_address=192.168.10.10/24`
+static ip_address=192.168.10.10/24
+```
 
 ## please comment out #denyinterfaces wlan0 !
 
@@ -74,17 +80,21 @@ static ip_address=192.168.10.10/24`
 
 
 ## Enable Daemon
-`sudo systemctl unmask hostapd
+```
+sudo systemctl unmask hostapd
 sudo systemctl enable hostapd
-sudo systemctl start hostapd`
+sudo systemctl start hostapd
+```
 
-`pi@unvtportable:/etc/default $ sudo systemctl unmask hostapd`
-`Removed /etc/systemd/system/hostapd.service.`
-`pi@unvtportable:/etc/default $ sudo systemctl enable hostapd`
-`Synchronizing state of hostapd.service with SysV service script with /lib/systemd/systemd-sysv-install.`
-`Executing: /lib/systemd/systemd-sysv-install enable hostapd`
-`pi@unvtportable:/etc/default $ sudo systemctl start hostapd`
-`pi@unvtportable:/etc/default $ `
+```
+pi@unvtportable:/etc/default $ sudo systemctl unmask hostapd
+Removed /etc/systemd/system/hostapd.service.
+pi@unvtportable:/etc/default $ sudo systemctl enable hostapd
+Synchronizing state of hostapd.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable hostapd
+pi@unvtportable:/etc/default $ sudo systemctl start hostapd
+pi@unvtportable:/etc/default $ 
+```
 
 ![image](https://user-images.githubusercontent.com/51436920/198629173-2c213296-a6c8-4845-9983-57f015ed9284.png)
 
@@ -108,9 +118,12 @@ pi@unvtportable:/etc/dhcp $
 
 ## Start Daemon
 
+```
 sudo systemctl enable isc-dhcp-server
 sudo systemctl restart isc-dhcp-server
+```
 
+```
 pi@unvtportable:/etc/dhcp $ sudo systemctl enable isc-dhcp-server
 isc-dhcp-server.service is not a native service, redirecting to systemd-sysv-install.
 Executing: /lib/systemd/systemd-sysv-install enable isc-dhcp-server
@@ -118,5 +131,6 @@ pi@unvtportable:/etc/dhcp $ sudo systemctl restart isc-dhcp-server
 Job for isc-dhcp-server.service failed because the control process exited with error code.
 See "systemctl status isc-dhcp-server.service" and "journalctl -xe" for details.
 pi@unvtportable:/etc/dhcp $ 
+```
 
 ![image](https://user-images.githubusercontent.com/51436920/198630228-364de13e-cccf-4e84-9243-7ab1be44edea.png)
