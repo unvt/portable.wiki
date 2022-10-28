@@ -72,6 +72,49 @@ static ip_address=192.168.10.10/24`
 
 
 ## Enable Daemon
-sudo systemctl unmask hostapd
+`sudo systemctl unmask hostapd
 sudo systemctl enable hostapd
-sudo systemctl start hostapd
+sudo systemctl start hostapd`
+
+`pi@unvtportable:/etc/default $ sudo systemctl unmask hostapd`
+`Removed /etc/systemd/system/hostapd.service.`
+`pi@unvtportable:/etc/default $ sudo systemctl enable hostapd`
+`Synchronizing state of hostapd.service with SysV service script with /lib/systemd/systemd-sysv-install.`
+`Executing: /lib/systemd/systemd-sysv-install enable hostapd`
+`pi@unvtportable:/etc/default $ sudo systemctl start hostapd`
+`pi@unvtportable:/etc/default $ `
+
+![image](https://user-images.githubusercontent.com/51436920/198629173-2c213296-a6c8-4845-9983-57f015ed9284.png)
+
+## Configuration of isc-dhcp-server
+* IPs to be assigned by DHCP are 192.168.10.5 - 192.168.10.200.
+Edit /etc/dhcp/dhcpd.conf.
+
+subnet 192.168.10.0 netmask 255.255.255.0 {
+  range 192.168.10.5 192.168.10.200;
+  option broadcast-address 192.168.10.255;
+  default-lease-time 600;
+  max-lease-time 7200;
+}
+
+pi@unvtportable:/etc/dhcp $ pwd
+/etc/dhcp
+pi@unvtportable:/etc/dhcp $ sudo vi dhcpd.conf 
+pi@unvtportable:/etc/dhcp $ 
+
+![image](https://user-images.githubusercontent.com/51436920/198629826-4cda3139-d894-4fd6-8cea-b7f5fb10d613.png)
+
+## Start Daemon
+
+sudo systemctl enable isc-dhcp-server
+sudo systemctl restart isc-dhcp-server
+
+pi@unvtportable:/etc/dhcp $ sudo systemctl enable isc-dhcp-server
+isc-dhcp-server.service is not a native service, redirecting to systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable isc-dhcp-server
+pi@unvtportable:/etc/dhcp $ sudo systemctl restart isc-dhcp-server
+Job for isc-dhcp-server.service failed because the control process exited with error code.
+See "systemctl status isc-dhcp-server.service" and "journalctl -xe" for details.
+pi@unvtportable:/etc/dhcp $ 
+
+![image](https://user-images.githubusercontent.com/51436920/198630228-364de13e-cccf-4e84-9243-7ab1be44edea.png)
