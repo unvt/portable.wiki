@@ -23,14 +23,14 @@ pi@unvtportable:~ $ `
 ###Rewrite /etc/dhcpcd.conf with an editor.
 
 
-`pi@unvtportable:/etc $ pwd`
-`/etc`
-`pi@unvtportable:/etc $ vi dhcpcd.conf `
+`pi@unvtportable:/etc $ pwd
+/etc
+pi@unvtportable:/etc $ vi dhcpcd.conf `
 
-`# UNVT Portable settings`
-`# denyinterfaces wlan0`
-`interface wlan0`
-`static ip_address=192.168.10.10/24`
+`# UNVT Portable settings
+# denyinterfaces wlan0
+interface wlan0
+static ip_address=192.168.10.10/24`
 
 ## please comment out #denyinterfaces wlan0 !
 
@@ -66,4 +66,12 @@ pi@unvtportable:~ $ `
 
 `DAEMON_CONF="/etc/hostapd/hostapd.conf"`
 
+![image](https://user-images.githubusercontent.com/51436920/198628251-6f30fb69-3031-4b16-881f-268fc1f118e0.png)
 
+![image](https://user-images.githubusercontent.com/51436920/198628289-10766c3d-4839-40d6-af76-490020dbe9d8.png)
+
+
+## Enable Daemon
+sudo systemctl unmask hostapd
+sudo systemctl enable hostapd
+sudo systemctl start hostapd
