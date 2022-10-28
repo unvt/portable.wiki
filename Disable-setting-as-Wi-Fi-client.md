@@ -1,4 +1,4 @@
-# Stop wpa_supplicant
+## Stop wpa_supplicant
 
 ```
 sudo systemctl stop wpa_supplicant
@@ -16,7 +16,7 @@ pi@unvtportable:~ $
 ![image](https://user-images.githubusercontent.com/51436920/198621309-b367952d-d37a-4960-9825-8d6dd199a29c.png)
 
 
-# Change dhcpcd setting to static IP
+## Change dhcpcd setting to static IP
 
 ## Basic strategy
 
