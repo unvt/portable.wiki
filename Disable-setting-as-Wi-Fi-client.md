@@ -134,8 +134,8 @@ Executing: /lib/systemd/systemd-sysv-install enable isc-dhcp-server
 pi@unvtportable:/etc/dhcp $ sudo systemctl restart isc-dhcp-server
 Job for isc-dhcp-server.service failed because the control process exited with error code.
 See "systemctl status isc-dhcp-server.service" and "journalctl -xe" for details.
-pi@unvtportable:/etc/dhcp $ ```
+pi@unvtportable:/etc/dhcp $ 
+```
 
 
-<img width="559" alt="149605523-1ef11e98-6e50-4100-89d9-39a22f7f8928" src="https://user-images.githubusercontent.com/51436920/198634693-1475536c-5d19-4b6a-8e14-faf046fd8ae9.png">
-
+![image](https://user-images.githubusercontent.com/51436920/198634988-983848b8-7423-49c4-b84e-5ad174cc7fec.png)
