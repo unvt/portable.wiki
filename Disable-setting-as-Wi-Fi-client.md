@@ -134,4 +134,3 @@ See "systemctl status isc-dhcp-server.service" and "journalctl -xe" for details.
 pi@unvtportable:/etc/dhcp $ 
 ```
 
-![image](https://user-images.githubusercontent.com/51436920/198630228-364de13e-cccf-4e84-9243-7ab1be44edea.png)
