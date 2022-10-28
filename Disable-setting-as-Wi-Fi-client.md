@@ -24,7 +24,7 @@ pi@unvtportable:~ $
 * IPs to be assigned by DHCP are 192.168.10.5 - 192.168.10.200.
 
 
-###Rewrite /etc/dhcpcd.conf with an editor.
+### Rewrite /etc/dhcpcd.conf with an editor.
 
 
 ```
