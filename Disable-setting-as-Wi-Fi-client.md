@@ -136,5 +136,6 @@ Job for isc-dhcp-server.service failed because the control process exited with e
 See "systemctl status isc-dhcp-server.service" and "journalctl -xe" for details.
 pi@unvtportable:/etc/dhcp $ ```
 
+
 ![image](https://user-images.githubusercontent.com/51436920/198632889-d1b7d741-368a-450a-ad29-592e5942cc7f.png)
 
