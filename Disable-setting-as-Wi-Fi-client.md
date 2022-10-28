@@ -56,15 +56,16 @@ static ip_address=192.168.10.10/24
 * Password is also dronebird
 * Note that you cannot save /etc/hostapd/hostapd.conf with a Permission Error unless you use the sudo command to write the new file.
 
-`interface=wlan0`
-`driver=nl80211`
-`hw_mode=g`
-`channel=3`
-`ssid=dronebird`
-`wpa=2`
-`wpa_key_mgmt=WPA-PSK`
-`wpa_passphrase=dronebird`
-`rsn_pairwise=CCMP`
+interface=wlan0
+driver=nl80211
+hw_mode=g
+channel=3
+ssid=dronebird
+wpa=2
+wpa_key_mgmt=WPA-PSK
+wpa_passphrase=dronebird
+rsn_pairwise=CCMP
+```
 
 ![image](https://user-images.githubusercontent.com/51436920/198626421-5309fd6a-6777-4aa9-9089-c263c290d381.png)
 
