@@ -13,3 +13,4 @@ sudo systemctl enable isc-dhcp-server
 sudo systemctl restart isc-dhcp-server
 ```
 
+* Perhaps a restart of hostapd should make SSID: dronebird accessible.
