@@ -1,7 +1,9 @@
 # Stop wpa_supplicant
 
-`sudo systemctl stop wpa_supplicant
-sudo systemctl disable wpa_supplicant`
+```
+sudo systemctl stop wpa_supplicant
+sudo systemctl disable wpa_supplicant
+```
 
 `pi@unvtportable:~ $ sudo systemctl stop wpa_supplicant
 pi@unvtportable:~ $ sudo systemctl disable wpa_supplicant
