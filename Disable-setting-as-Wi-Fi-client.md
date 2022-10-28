@@ -125,10 +125,15 @@ pi@unvtportable:/etc/dhcp $
 
 ## Start Daemon
 
-```sudo systemctl enable isc-dhcp-server
-sudo systemctl restart isc-dhcp-server```
 
-```pi@unvtportable:/etc/dhcp $ sudo systemctl enable isc-dhcp-server
+```
+sudo systemctl enable isc-dhcp-server
+sudo systemctl restart isc-dhcp-server
+```
+
+
+```
+pi@unvtportable:/etc/dhcp $ sudo systemctl enable isc-dhcp-server
 isc-dhcp-server.service is not a native service, redirecting to systemd-sysv-install.
 Executing: /lib/systemd/systemd-sysv-install enable isc-dhcp-server
 pi@unvtportable:/etc/dhcp $ sudo systemctl restart isc-dhcp-server
