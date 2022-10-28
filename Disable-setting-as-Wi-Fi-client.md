@@ -32,5 +32,28 @@
 `interface wlan0`
 `static ip_address=192.168.10.10/24`
 
-## please comment out #denyinterfaces wlan0!
+## please comment out #denyinterfaces wlan0 !
 
+# Restart dhcpcd
+
+`% sudo systemctl restart dhcpcd`
+
+![image](https://user-images.githubusercontent.com/51436920/198624869-0656ddd6-fb51-48bc-9b2e-59b955fa8b24.png)
+
+
+* After restarting dhcpcd, the terminal will be unresponsive, but you can launch another window and login with ssh to continue working.
+# Configuration of hostapd
+## Edit /etc/hostapd/hostapd.conf
+* SSID is set to dronebird
+* Password is also dronebird
+* Note that you cannot save /etc/hostapd/hostapd.conf with a Permission Error unless you use the sudo command to write the new file.
+
+`interface=wlan0`
+`driver=nl80211`
+`hw_mode=g`
+`channel=3`
+`ssid=dronebird`
+`wpa=2`
+`wpa_key_mgmt=WPA-PSK`
+`wpa_passphrase=dronebird`
+`rsn_pairwise=CCMP`
