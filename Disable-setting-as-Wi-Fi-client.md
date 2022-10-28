@@ -109,12 +109,14 @@ pi@unvtportable:/etc/default $
 * IPs to be assigned by DHCP are 192.168.10.5 - 192.168.10.200.
 Edit /etc/dhcp/dhcpd.conf.
 
-subnet 192.168.10.0 netmask 255.255.255.0 {
+```subnet 192.168.10.0 netmask 255.255.255.0 {
   range 192.168.10.5 192.168.10.200;
   option broadcast-address 192.168.10.255;
   default-lease-time 600;
   max-lease-time 7200;
 }
+```
+
 
 pi@unvtportable:/etc/dhcp $ pwd
 /etc/dhcp
