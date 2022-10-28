@@ -1,0 +1,1 @@
+Stop wpa_supplicant
