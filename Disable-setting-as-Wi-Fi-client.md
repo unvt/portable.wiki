@@ -119,18 +119,16 @@ pi@unvtportable:/etc/dhcp $
 
 ## Start Daemon
 
-```
-sudo systemctl enable isc-dhcp-server
-sudo systemctl restart isc-dhcp-server
-```
+```sudo systemctl enable isc-dhcp-server
+sudo systemctl restart isc-dhcp-server```
 
-```
-pi@unvtportable:/etc/dhcp $ sudo systemctl enable isc-dhcp-server
+```pi@unvtportable:/etc/dhcp $ sudo systemctl enable isc-dhcp-server
 isc-dhcp-server.service is not a native service, redirecting to systemd-sysv-install.
 Executing: /lib/systemd/systemd-sysv-install enable isc-dhcp-server
 pi@unvtportable:/etc/dhcp $ sudo systemctl restart isc-dhcp-server
 Job for isc-dhcp-server.service failed because the control process exited with error code.
 See "systemctl status isc-dhcp-server.service" and "journalctl -xe" for details.
-pi@unvtportable:/etc/dhcp $ 
-```
+pi@unvtportable:/etc/dhcp $ ```
+
+![image](https://user-images.githubusercontent.com/51436920/198632889-d1b7d741-368a-450a-ad29-592e5942cc7f.png)
 
