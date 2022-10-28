@@ -1,7 +1,7 @@
 ## Temporarily change Permission of /var/www to 777
 
-`
-``pi@unvtportable:/var/www $ sudo chmod 777 -R .
+```
+pi@unvtportable:/var/www $ sudo chmod 777 -R .
 pi@unvtportable:/var/www $ ls -al
 total 12
 drwxrwxrwx  3 root root 4096 Jan 15 10:16 .
