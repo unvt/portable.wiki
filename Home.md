@@ -8,4 +8,5 @@ https://github.com/unvt/portable/wiki/2.-How-to-use
 ## 3. FAQ
 
 
-## Appendix
+## [Appendix](https://github.com/unvt/portable/wiki/Appendix)
+https://github.com/unvt/portable/wiki/Appendix
