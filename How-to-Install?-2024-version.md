@@ -1,10 +1,13 @@
-# 0. RaspberryPi OSのインストール
+# 0. Installing RaspberryPi OS
 ## Hardware
  * RaspberryPi 5 8GB
  * MicroSD 128GB
  
 ## Software
  * RaspberryPi OS LITE(64-bit) for RaspberryPI 5
+
+![image](https://github.com/user-attachments/assets/0c789089-3fcf-44c7-8d52-11450b8f3dbd)
+
 
 ---
 
@@ -13,13 +16,13 @@
 ssh unvt@raspberrypi.local
 ```
 
-## ssh でログインできない場合は該当する古いホストキーを削除して、再度ホストキーを設定する
+## If you cannot log in with ssh, delete the old host key and set the host key again.
 
 ```
 ssh-keygen -R unvtportable.local
 ```
 
-# 2. nginx インストール
+# 2. Installing nginx
 
 ## apt update
 ```
