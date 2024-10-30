@@ -6,5 +6,5 @@
 
 
 ## How to Use
-* How to Use [in English]
-* 使い方 [in Japanese]
+* How to Use <in English <img src="https://github.com/user-attachments/assets/e0d88229-7b44-4fff-b177-d23d1a918628" width="15" /> >
+* 使い方 <in Japanese <img src="https://github.com/user-attachments/assets/6598bc34-ebc4-4174-aba9-d019086159af" width="15" /> >
